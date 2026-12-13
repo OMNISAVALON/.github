@@ -18,6 +18,16 @@
     "profile_readme": "https://raw.githubusercontent.com/OMNISAVALON/.github/main/profile/README.md",
     "constellation_json": "https://raw.githubusercontent.com/OMNISAVALON/.github/main/constellation.json"
   },
+  "external_surfaces": {
+    "gitlab": "https://gitlab.com/omnisavalon",
+    "huggingface_spaces": [
+      "https://huggingface.co/spaces/OMNISAVALON/kpf432-pqc-site",
+      "https://huggingface.co/spaces/OMNISAVALON/qholo-spec",
+      "https://huggingface.co/spaces/OMNISAVALON/avalon-shifter"
+    ],
+    "devto": "https://dev.to/omnisavalon",
+    "pypi": "https://pypi.org/project/kpf432-shield/"
+  },
   "organs": [
     {
       "id": "kpf432-pqc-shield",
