@@ -26,3 +26,10 @@ All public OMNISAVALON tools operate 100% locally with zero external runtime dep
 - Browser KPF-432 WASM32 Verifier: https://omnisavalon-kpf432-pqc-site.static.hf.space/
 - Browser `.qholo` WASM32 Inspector: https://omnisavalon-qholo-spec.static.hf.space/
 - Zenodo DOI Anchors: `10.5281/zenodo.24954059` (KPF-432) and `10.5281/zenodo.24628193` (qholo-spec)
+
+## External Surfaces & Mirrors
+
+- GitLab Mirrors: https://gitlab.com/omnisavalon
+- Hugging Face Spaces: https://huggingface.co/OMNISAVALON (`kpf432-pqc-site`, `qholo-spec`, `avalon-shifter`)
+- Dev.to Technical Articles: https://dev.to/omnisavalon
+- PyPI CLI Package: https://pypi.org/project/kpf432-shield/
