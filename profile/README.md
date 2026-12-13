@@ -1,6 +1,6 @@
 # OMNISAVALON — Sovereign Zero-Dependency Constellation (`Web8 • 432 Hz`)
 
-> **Creator & Architect:** **Ihor Dietochevskyi (`OMNISAVALON • ЭХОСКРИПАЧ`)** — Prague, Czech Republic  
+> **Creator & Architect:** **Ihor Dietochevskyi (`OMNISAVALON`)** — Prague, Czech Republic  
 > **Core Principle:** Pure local-first tools, zero third-party dependency bloat, zero cloud lock-in, and cryptographic integrity verifiable by humans and AI minds alike.
 
 Every component of **OMNISAVALON** works directly on your own machine using pure Python (`>= 3.10` standard library) and `#![no_std]` Rust `WASM32`, connected by open `.qholo` holographic containers and verifiable cryptographic seals.
@@ -45,3 +45,12 @@ Copy `antigravity-plugin/` from either repository into your local Antigravity pl
 
 - **AI Context Manifest (`llms.txt`):** [`https://raw.githubusercontent.com/OMNISAVALON/.github/main/llms.txt`](https://raw.githubusercontent.com/OMNISAVALON/.github/main/llms.txt)
 - **Structured Constellation Graph (`constellation.json`):** [`https://raw.githubusercontent.com/OMNISAVALON/.github/main/constellation.json`](https://raw.githubusercontent.com/OMNISAVALON/.github/main/constellation.json)
+
+---
+
+## External Mirrors & Live Surfaces
+
+- **GitLab Mirrors:** [`https://gitlab.com/omnisavalon`](https://gitlab.com/omnisavalon)
+- **Hugging Face Spaces (Live WASM32 Verifiers):** [`https://huggingface.co/OMNISAVALON`](https://huggingface.co/OMNISAVALON) (`kpf432-pqc-site`, `qholo-spec`, `avalon-shifter`)
+- **Dev.to Engineering Notes:** [`https://dev.to/omnisavalon`](https://dev.to/omnisavalon)
+- **PyPI Package:** [`https://pypi.org/project/kpf432-shield/`](https://pypi.org/project/kpf432-shield/)
