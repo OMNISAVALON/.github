@@ -1,0 +1,28 @@
+# OMNISAVALON
+
+> Sovereign zero-dependency developer security, local multi-mind AI memory, and open binary container specifications built on pure Python (>= 3.10 stdlib) and Rust WASM32. Created by Ihor Dietochevskyi (OMNISAVALON), Prague, Czech Republic.
+
+All public OMNISAVALON tools operate 100% locally with zero external runtime dependencies, zero cloud lock-in, and reproducible cryptographic verification.
+
+## Core Repositories
+
+- [OMNISAVALON Organization Profile](https://github.com/OMNISAVALON): Unified constellation map connecting all 5 public organs.
+- [kpf432-pqc-shield](https://github.com/OMNISAVALON/kpf432-pqc-shield): Zero-dependency Post-Quantum Cryptography diversity & Web3 PQC auditor, wire-level TLS 1.3 X25519MLKEM768 prober, Chrome Mar 15 2027 ECDSA P-256 CA validator, CVE-2021-42574 Unicode BiDi scanner, Claim Hygiene evaluator, 8-Axis Holistic Resilience Radar, and official Antigravity plugin (`pip install kpf432-shield`, 9 MCP tools).
+- [avalon-symphonic-memory](https://github.com/OMNISAVALON/avalon-symphonic-memory): Sovereign local multi-mind `.qholo` memory (`SMP-432`) for AI agents with 4 attention shelves (`FOCUS`, `PERIPHERY`, `HORIZON`, `ARCHIVE`), trust tiers (`CREATOR_DECREE`, `VERIFIED`, `REJECTED_DEAD_END`, `HYPOTHESIS`), secret scrubbing, hypothesis branches, context handoff capsules, evolutionary rationale ledger, and Antigravity plugin (2 MCP tools).
+- [qholo-spec](https://github.com/OMNISAVALON/qholo-spec): Open specification and conformance vectors for the `.qholo` (`application/vnd.omnisavalon.qholo`, magic `AVALON_QHOLO_V8\0`), `.avl`, `.w9p`, `.emo`, `.xeno`, and `.qfield` continuum formats.
+- [avalon-shifter](https://github.com/OMNISAVALON/avalon-shifter): Lightweight offline RU <-> EN keyboard layout aligner across 5 platforms with zero third-party packages.
+- [prior-art-chronicle](https://github.com/OMNISAVALON/prior-art-chronicle): Verifiable prior-art chronicle and pure `#![no_std]` WASM32 cryptographic kernel.
+
+## Machine-Readable Artifacts
+
+- [Constellation JSON Graph](https://raw.githubusercontent.com/OMNISAVALON/.github/main/constellation.json): Complete structured inventory of repositories, MCP tools, CLI commands, Zenodo DOIs, and inter-organ edges.
+- [Organization Profile README](https://raw.githubusercontent.com/OMNISAVALON/.github/main/profile/README.md): Human-readable overview and Mermaid topology.
+
+## Quick Commands & Live Verifiers
+
+- CLI Audit & PQC Probe: `pip install kpf432-shield && kpf432-shield --audit ./src --probe example.com:443 --policy ai-accelerated-2027`
+- KPF-432 MCP Server: `kpf432-shield --mcp` (or Antigravity plugin `antigravity-plugin/`)
+- SMP-432 Local Memory MCP Server: `python -B antigravity-plugin/server/smp432_mcp_app.py --data-dir ~/.avalon_symphonic_memory`
+- Browser KPF-432 WASM32 Verifier: https://omnisavalon-kpf432-pqc-site.static.hf.space/
+- Browser `.qholo` WASM32 Inspector: https://omnisavalon-qholo-spec.static.hf.space/
+- Zenodo DOI Anchors: `10.5281/zenodo.24954059` (KPF-432) and `10.5281/zenodo.24628193` (qholo-spec)
