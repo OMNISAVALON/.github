@@ -1,0 +1,102 @@
+{
+  "schema": "omnisavalon-constellation-v1",
+  "organization": "OMNISAVALON",
+  "github_url": "https://github.com/OMNISAVALON",
+  "creator": {
+    "name": "Ihor Dietochevskyi",
+    "handle": "OMNISAVALON",
+    "location": "Prague, Czech Republic"
+  },
+  "principles": [
+    "zero-external-runtime-dependencies",
+    "local-first-sovereign-execution",
+    "zero-cloud-lock-in",
+    "verifiable-cryptographic-integrity"
+  ],
+  "beacons": {
+    "llms_txt": "https://raw.githubusercontent.com/OMNISAVALON/.github/main/llms.txt",
+    "profile_readme": "https://raw.githubusercontent.com/OMNISAVALON/.github/main/profile/README.md",
+    "constellation_json": "https://raw.githubusercontent.com/OMNISAVALON/.github/main/constellation.json"
+  },
+  "organs": [
+    {
+      "id": "kpf432-pqc-shield",
+      "repo": "OMNISAVALON/kpf432-pqc-shield",
+      "url": "https://github.com/OMNISAVALON/kpf432-pqc-shield",
+      "role": "Post-Quantum Cryptography diversity auditor, live TLS 1.3 X25519MLKEM768 & Chrome Mar 2027 P-256 prober, Unicode BiDi hygiene scanner, Claim Hygiene evaluator, 8-axis Kintsugi Radar, and Antigravity plugin",
+      "license": "Apache-2.0 (Stratum I Open Bridge)",
+      "runtime": ["Python >= 3.10 stdlib", "Rust WASM32"],
+      "install": {
+        "pypi": "pip install kpf432-shield",
+        "antigravity_plugin_subdir": "antigravity-plugin"
+      },
+      "mcp_tools": [
+        "kpf432_radar_pane",
+        "kpf432_rebalance_plan",
+        "kpf432_audit_repo",
+        "kpf432_probe_tls",
+        "kpf432_diff_probes",
+        "kpf432_check_hygiene",
+        "kpf432_audit_web3_pqc",
+        "kpf432_verify_claim_hygiene",
+        "kpf432_check_ratchet"
+      ],
+      "anchors": {
+        "pypi": "https://pypi.org/project/kpf432-shield/",
+        "zenodo_doi": "10.5281/zenodo.24954059",
+        "mcpservers_org": "https://mcpservers.org/servers/omnisavalon/kpf432-pqc-shield",
+        "wasm32_demo": "https://omnisavalon-kpf432-pqc-site.static.hf.space/"
+      }
+    },
+    {
+      "id": "avalon-symphonic-memory",
+      "repo": "OMNISAVALON/avalon-symphonic-memory",
+      "url": "https://github.com/OMNISAVALON/avalon-symphonic-memory",
+      "role": "Sovereign local multi-mind .qholo memory crystal (SMP-432) for AI agents: 4 attention shelves, epistemic trust tiers, secret scrubbing, hypothesis branches, handoff capsules, and evolutionary rationale ledger",
+      "license": "Apache-2.0",
+      "runtime": ["Python >= 3.10 stdlib"],
+      "install": {
+        "antigravity_plugin_subdir": "antigravity-plugin"
+      },
+      "mcp_tools": [
+        "smp432_memory_board",
+        "smp432_memory"
+      ],
+      "storage_magic": "AVALON_QHOLO_V8\\0"
+    },
+    {
+      "id": "qholo-spec",
+      "repo": "OMNISAVALON/qholo-spec",
+      "url": "https://github.com/OMNISAVALON/qholo-spec",
+      "role": "Open specification and conformance test vectors for .qholo, .avl, .w9p, .emo, .xeno, and .qfield continuum formats",
+      "license": "LicenseRef-OMNISAVALON-ASL-ULPF-4.0",
+      "runtime": ["Node.js (0 npm packages)", "Rust WASM32"],
+      "anchors": {
+        "zenodo_doi": "10.5281/zenodo.24628193",
+        "wasm32_demo": "https://omnisavalon-qholo-spec.static.hf.space/",
+        "iana_media_type": "application/vnd.omnisavalon.qholo"
+      }
+    },
+    {
+      "id": "avalon-shifter",
+      "repo": "OMNISAVALON/avalon-shifter",
+      "url": "https://github.com/OMNISAVALON/avalon-shifter",
+      "role": "Lightweight offline RU <-> EN keyboard layout & intent aligner across 5 platforms",
+      "runtime": ["Python stdlib", "Rust"]
+    },
+    {
+      "id": "prior-art-chronicle",
+      "repo": "OMNISAVALON/prior-art-chronicle",
+      "url": "https://github.com/OMNISAVALON/prior-art-chronicle",
+      "role": "Verifiable prior-art chronicle and pure #![no_std] WASM32 cryptographic kernel",
+      "runtime": ["Rust WASM32", "Node.js"]
+    }
+  ],
+  "edges": [
+    {"from": "qholo-spec", "to": "avalon-symphonic-memory", "relation": "defines-container-format"},
+    {"from": "qholo-spec", "to": "kpf432-pqc-shield", "relation": "shares-sovereign-integrity-model"},
+    {"from": "qholo-spec", "to": "prior-art-chronicle", "relation": "anchored-by"},
+    {"from": "kpf432-pqc-shield", "to": "avalon-symphonic-memory", "relation": "complements-in-antigravity-plugin-suite"},
+    {"from": "avalon-shifter", "to": "qholo-spec", "relation": "reads-sealed-avl-intent"}
+  ]
+}
